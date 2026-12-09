@@ -1,0 +1,2 @@
+model,device_name,trainable_params,total_params,mean_train_seconds,std_train_seconds,mean_train_peak_gpu_mb,infer_peak_gpu_mb,gpu_batch32_ms_per_tweet,gpu_single_ms_per_tweet,cpu_batch32_ms_per_tweet,cpu_single_ms_per_tweet
+BERTweet,Tesla T4,134310145,134310145,218.61550203959146,1.6480997563591528,3865.64599609375,3236.32861328125,3.564446577861315,16.85788988000013,159.74554687499955,191.30003969999962
