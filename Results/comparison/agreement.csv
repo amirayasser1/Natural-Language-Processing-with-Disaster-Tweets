@@ -1,0 +1,5 @@
+,tweets
+both correct,806
+only BERTweet correct,98
+only BiLSTM correct,54
+both wrong,108
